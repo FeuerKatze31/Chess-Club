@@ -1,0 +1,1 @@
+{"name":"chess-club","version":"1.0.0","description":"Online chess with server codes, public server list and a board editor","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=16"},"license":"MIT"}
